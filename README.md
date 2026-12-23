@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kanika Kharbanda
 
-<!--
-**Kanika-KK/Kanika-KK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA (AI/ML) student, graduating in 2027. I'm interested in applied AI, data engineering, and building practical software that solves real problems.
 
-Here are some ideas to get you started:
+## What I'm learning and building
+- Python, SQL, and PySpark for reliable data pipelines
+- Model evaluation and practical machine learning
+- Backend APIs, testing, and reproducible deployments
+- Data analytics and workflow automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio roadmap
+I'm currently building my public portfolio. My first planned project is a synthetic retail-data pipeline with data-quality checks and documented outputs.
+
+## Current focus
+Learning to take a problem from raw data through a tested pipeline, model, or service to a result someone can use.
